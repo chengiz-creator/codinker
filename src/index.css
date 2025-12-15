@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #3cefff;
+  --primary-dark: #0a9ead;
+  --secondary-color: #6a3cef;
+  --tertiary-color: #ef3cfe;
+  --accent-color: #3cefb1;
+  --background-dark: #050505;
+  --background-light: #0f0f13;
+  --text-color: #ffffff;
+  --text-secondary: #a0a0b0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-dark);
+  color: var(--text-color);
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white;
+  }
+}
+
+@layer components {
+  .text-primary-glow {
+    @apply text-[#3CEFFF];
+  }
+
+  .bg-primary-500 {
+    @apply bg-[#3CEFFF];
+  }
+
+  .bg-secondary-500 {
+    @apply bg-[#6A3CEF];
+  }
+
+  .from-primary-400 {
+    @apply from-[#3CEFFF];
+  }
+
+  .from-primary-500 {
+    @apply from-[#3CEFFF];
+  }
+
+  .to-secondary-400 {
+    @apply to-[#6A3CEF];
+  }
+
+  .to-secondary-500 {
+    @apply to-[#6A3CEF];
+  }
+}

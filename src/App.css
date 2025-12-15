@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #3cefff;
+  --primary-dark: #0a9ead;
+  --secondary-color: #6a3cef;
+  --tertiary-color: #ef3cfe;
+  --accent-color: #3cefb1;
+  --background-dark: #050505;
+  --background-light: #0f0f13;
+  --text-color: #ffffff;
+  --text-secondary: #a0a0b0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: var(--background-dark);
+  color: var(--text-color);
+  overflow-x: hidden;
+}
+
+.dark-theme {
+  background-color: var(--background-dark);
+  color: var(--text-color);
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.text-gradient {
+  background: linear-gradient(
+    to right,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+.shadow-glow {
+  box-shadow: 0 0 15px rgba(60, 239, 255, 0.3);
+}
+
+.shadow-glow-intense {
+  box-shadow: 0 0 25px rgba(60, 239, 255, 0.5);
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
